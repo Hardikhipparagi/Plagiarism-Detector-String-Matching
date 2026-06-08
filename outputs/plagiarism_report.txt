@@ -1,0 +1,31 @@
+
+PLAGIARISM DETECTION REPORT
+=================================
+
+Original Words : 25
+Submitted Words : 25
+Common Words : 22
+Similarity Score : 88.0%
+
+MATCHING PHRASES
+=================================
+
+data data structures
+and algorithms are
+world machine learning
+to learn from
+artificial intelligence is
+across the world
+data structures and
+algorithms are important
+for software engineering
+intelligence is transforming
+important for software
+the world machine
+structures and algorithms
+learn from data
+is transforming industries
+transforming industries across
+are important for
+industries across the
+from data data

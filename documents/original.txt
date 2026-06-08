@@ -1,0 +1,5 @@
+Artificial Intelligence is transforming industries across the world.
+
+Machine learning allows systems to learn from data.
+
+Data structures and algorithms are important for software engineering.
